@@ -5,6 +5,7 @@ pipeline{
        stage('Build') {
            steps {
                echo 'Starting Build Stage'
+               sh 'echo "Build completed successfully" >build-info.txt'
            }
         }
        stage('Test') {
@@ -21,6 +22,9 @@ pipeline{
        }
    }
    post {
+       always {
+           archiveArtifacts artifacts:'build-info-txt', fingerprint: true
+             }
        success {
            echo 'Pipeline executed successfull'
              }
