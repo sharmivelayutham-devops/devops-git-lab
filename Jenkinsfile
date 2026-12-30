@@ -24,7 +24,7 @@ pipeline{
    }
    post {
        always {
-           archiveArtifacts artifacts: 'build-info-txt', fingerprint: true
+           archiveArtifacts artifacts: '**/build-info-txt', fingerprint: true
              }
        success {
            echo 'Pipeline executed successfull'
