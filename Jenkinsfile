@@ -1,6 +1,8 @@
 
 pipeline {
-    agent any
+    agent {
+        label 'linux-agent'
+    }
     stages {
        stage('Build') {
            steps {
