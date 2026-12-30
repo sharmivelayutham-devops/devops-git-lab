@@ -27,7 +27,7 @@ pipeline {
            echo 'Checking build artifact'
            sh 'pwd'
            sh 'ls -l build-info.txt'
-           archiveArtifacts artifacts: 'build-info-txt', fingerprint: true
+           archiveArtifacts artifacts: 'build-info.txt', fingerprint: true
              }
        success {
            echo 'Pipeline executed successfull'
