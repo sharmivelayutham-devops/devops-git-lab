@@ -1,5 +1,5 @@
 
-pipeline{
+pipeline {
     agent any
     stages {
        stage('Build') {
@@ -24,6 +24,9 @@ pipeline{
    }
    post {
        always {
+           echo 'Checking build artifact'
+           sh 'pwd'
+           sh 'ls -l build-info.txt'
            archiveArtifacts artifacts: 'build-info-txt', fingerprint: true
              }
        success {
