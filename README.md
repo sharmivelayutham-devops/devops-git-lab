@@ -1,2 +1,2 @@
 Testing Jenkins automatic build trigger
-SEcond test- Jenkins Poll SCM
+Second test- Jenkins Poll SCM
